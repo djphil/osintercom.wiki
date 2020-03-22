@@ -1,4 +1,4 @@
-<h1>OpenSim Intercom v0.1</h1>
+<h1>OpenSim Intercom v0.2</h1>
 Welcome to the OpenSim Intercom wiki!
 <h2>Demo</h2>
 
