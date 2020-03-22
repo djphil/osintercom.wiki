@@ -6,7 +6,7 @@ Welcome to the OpenSim Intercom wiki!
 
 
 <h2>Features</h2>
-* Smileys
+* Smileys<br />
 * and more ...
 
 <h2>Requierment</h2>
