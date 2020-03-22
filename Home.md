@@ -14,7 +14,7 @@ Php7, Apache<br />
 Windows 10<br />
 
 <h2>Download</h2>
-<a class="btn btn-default btn-success btn-xs" href="https://github.com/djphil/intercom">
+<a class="btn btn-default btn-success btn-xs" href="https://github.com/djphil/osintercom">
 <i class="glyphicon glyphicon-save"></i> GitHub</a> Source Code
 
 <h2>Install</h2>
