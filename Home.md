@@ -27,7 +27,7 @@ How to add more Smileys ?
 1) Add your smiley images into img/smileys
 2) Edit the $smileys array into the file inc/smileys.php
 
-<code>eg: ':i' => '<img class="smiley" src="img/smileys/icon_image.gif"/>'</code>
+<pre>eg: ':i' => '<img class="smiley" src="img/smileys/icon_image.gif"/>'</pre>
 
 /!\ Watch out for the comma /!\ ![OpenSim Login Screen v0.1](https://github.com/djphil/osintercom/blob/master/img/smileys/icon_razz.gif?raw=true)
 
