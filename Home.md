@@ -24,7 +24,7 @@ TODO ...
 
 How to add more Smileys ?
 
-1) Add your smiley images into img/smileys
+1) Add your smiley images into img/smileys/
 2) Edit the $smileys array into the file inc/smileys.php
 
 ```php
